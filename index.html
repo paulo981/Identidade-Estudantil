@@ -1,1 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Identidade Estudantil - UNIFAEL</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* Barra Superior */
+  .header {
+    background-color: #4CAF50;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  }
+
+  .content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Card de Informações */
+  .info-container {
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    padding: 15px;
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    gap: 15px;
+    border: 1px solid #333;
+    margin-bottom: 20px;
+  }
+
+  .photo-box {
+    width: 100px;
+    height: 120px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #4CAF50;
+    flex-shrink: 0;
+  }
+
+  .photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .details {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .details b {
+    color: #ffffff;
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .details span {
+    color: #aaaaaa;
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .details strong {
+    color: #eeeeee;
+  }
+
+  /* Status Matriculado */
+  .status-badge {
+    background-color: #2E7D32;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  /* Área do QR Code */
+  .qrcode-container {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .qrcode-container img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .update-text {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 20px;
+  }
+
+  /* Botão Fechar */
+  .btn-fechar {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    max-width: 350px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 20px;
+  }
+
+  /* Rodapé Informativo */
+  .footer-info {
+    background-color: #2E7D32;
+    width: 100%;
+    padding: 10px;
+    font-size: 11px;
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+</style>
+</head>
+<body>
+
+  <div class="header">
+    Identidade Estudantil
+  </div>
+
+  <div class="content">
+    <div class="info-container">
+      <div class="photo-box">
+        <img src="https://i.imgur.com/vH97NfH.png" alt="Paulo Arthur Santana Barbosa">
+      </div>
+      <div class="details">
+        <b>Paulo Arthur Santana Barbosa</b>
+        <span>Curso: <strong>Superior de Tecnologia em Análise e Desenvolvimento de Sistemas</strong></span>
+        <span>RA: <strong>23500544</strong></span>
+        <span>Período: <strong>1º Semestre - EAD 2026</strong></span>
+        <span>Matrícula: <strong>SerLab/47349174</strong></span>
+        <span>Turne: <strong>Virtual</strong></span>
+      </div>
+    </div>
+
+    <div class="status-badge">Matriculado</div>
+
+    <div class="qrcode-container">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=PauloArthurUNIFAEL2026&color=4CAF50" alt="QR Code">
+    </div>
+
+    <div class="update-text">
+      🔄 Clique para atualizar
+    </div>
+
+    <button class="btn-fechar">✖ Fechar</button>
+  </div>
+
+  <div class="footer-info">
+    <span>ℹ Código QR gerado em 10/02/2026 às 11:39:33</span>
+  </div>
+
+</body>
+</html>
 
